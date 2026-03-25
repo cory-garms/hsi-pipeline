@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  hsi-env:
+    build: .
+    image: hsi-env-image:latest
+    container_name: hsi-pipeline
+    volumes:
+      - .:/app
+    # Keep container running in background for development workflows
+    command: tail -f /dev/null
+    environment:
+      - PYTHONUNBUFFERED=1

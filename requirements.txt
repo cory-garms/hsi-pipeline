@@ -1,0 +1,7 @@
+spectral
+numpy
+scipy
+scikit-learn
+matplotlib
+tifffile
+imageio

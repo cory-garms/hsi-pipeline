@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data and large files
+data/
+outputs/
+*.tif
+*.img
+*.hdr
+
+# Container / Environment
+.env
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+Thumbs.db
